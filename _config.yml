@@ -1,0 +1,7 @@
+theme: jekyll-theme-cayman
+title: Cal Poly Geospatial Systems Research Laboratory
+description: Explore our work in ground and aerial surveying, remote sensing, and geospatial analysis
+exclude: 
+  - Gemfile
+  - Gemfile.lock
+repository: Cal-Poly-Geospatial-Systems-Lab/Cal-Poly-Geospatial-Systems-Lab.github.io
