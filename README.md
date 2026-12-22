@@ -5,6 +5,17 @@
 </p>
 See official Cal Poly site at [https://cafes.calpoly.edu/animal-science/geospatial-systems-lab](https://cafes.calpoly.edu/animal-science/geospatial-systems-lab).
 
+<div style="display: flex; justify-content: center;">
+  <iframe
+    src="https://www.youtube.com/embed/f-Q38AWNYEo?si=M74xF7J6MQUWnsE-"
+    title="YouTube video player"
+    style="display: block; width: 100%; aspect-ratio: 16 / 9; border: 0;"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen>
+  </iframe>
+</div>
+
 ## Overview
 
 The Cal Poly Geospatial Systems Research Laboratory (GSRL) ...
