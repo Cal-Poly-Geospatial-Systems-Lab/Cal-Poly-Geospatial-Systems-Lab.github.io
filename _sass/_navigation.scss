@@ -1,0 +1,35 @@
+.navbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+}
+
+.navbar a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: $header-heading-color;
+  text-decoration: none;
+  border-radius: 0.25rem;
+  font-size: 1.75rem;
+  font-weight: normal;
+  font-family: inherit;
+}
+@media (max-width: $large-breakpoint) {
+  .navbar a {
+    font-size: 1.33rem;
+  }
+}
+@media (max-width: $medium-breakpoint) {
+  .navbar a {
+    font-size: 1rem;
+  }
+}
+
+.navbar a:hover,
+.navbar a:focus-visible {
+  color: $header-heading-color;
+  background-color: $header-bg-color-secondary;
+  text-decoration: underline;
+}

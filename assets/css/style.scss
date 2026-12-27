@@ -1,0 +1,12 @@
+---
+---
+
+// sass variable values loaded before theme will be used by theme because variables.scss uses "$<var>: <value> !default"
+@import "cayman-variable-overrides"; // make modifications to theme variables
+
+@import "{{ site.theme }}"; // load theme
+
+@import "cayman-component-overrides"; // make modifications to theme components
+
+// custom components
+@import "navigation";
