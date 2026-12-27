@@ -1,8 +1,8 @@
 <!-- This is the main home page -->
 # Overview
-<!-- if have approval to use Cal Poly seal: src="assets/images/LOGO.jpg" -->
+<!-- if have approval to use Cal Poly seal: src="assets/images/LOGO.webp" -->
 <div style="text-align: center;">
-  <img src="assets/images/LOGO_noCalPoly.jpg" alt="GSRL Logo" style="width: 350px; max-width: 100%; height: auto;">
+  <img src="assets/images/LOGO_noCalPoly.webp" alt="GSRL Logo" style="width: 350px; max-width: 100%; height: auto;">
 </div>
 <strong>
 The Cal Poly Geospatial Systems Research Laboratory (GSRL) is a multidisciplinary group that brings students and faculty together to create high-resolution 2-D and 3-D models of forests, rangelands, watersheds, and agricultural sites.
