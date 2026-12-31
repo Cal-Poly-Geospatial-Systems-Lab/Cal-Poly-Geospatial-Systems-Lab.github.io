@@ -1,0 +1,40 @@
+<div class="imageComparison" data-image-comparison>
+  <div class="imageComparison__images">
+    <img
+      src="{{ include.right_image | relative_url }}"
+      alt="{{ include.right_alt | escape }}"
+    >
+
+    <div class="imageComparison__overlay">
+      <img
+        src="{{ include.left_image | relative_url }}"
+        alt="{{ include.left_alt | escape }}"
+      >
+    </div>
+
+    <span class="imageComparison__label imageComparison__label--left"
+          aria-hidden="true">{{ include.left_label | escape }}</span>
+    <span class="imageComparison__label imageComparison__label--right"
+          aria-hidden="true">{{ include.right_label | escape }}</span>
+    <span class="imageComparison__divider" aria-hidden="true">
+      <span class="imageComparison__handle">
+        <span class="imageComparison__arrow imageComparison__arrow--left"></span>
+        <span class="imageComparison__bar"></span>
+        <span class="imageComparison__arrow imageComparison__arrow--right"></span>
+      </span>
+    </span>
+
+    <input
+      class="imageComparison__slider"
+      type="range"
+      min="0"
+      max="100"
+      value="50"
+      aria-label="Adjust comparison between {{ include.left_label | escape }} and {{ include.right_label | escape }}"
+    >
+  </div>
+
+  {% if include.caption %}
+    <p class="imageComparison__caption">{{ include.caption | escape }}</p>
+  {% endif %}
+</div>

@@ -14,7 +14,7 @@
     Reload the website after changing the code to update the preview.
     Press Ctrl + C to stop the preview.
 1. `git add` the edited files and `git commit` your changes.
-1. `git push` your changes and check that the page deploys successfully by looking at the [deployments page for this repository](https://github.com/Cal-Poly-Geospatial-Systems-Lab/Cal-Poly-Geospatial-Systems-Lab.github.io/deployments).
+1. `git push` your changes and check that the page deploys successfully by looking at the [actions page for this repository](https://github.com/Cal-Poly-Geospatial-Systems-Lab/Cal-Poly-Geospatial-Systems-Lab.github.io/actions).
     The page may take a few minutes to update.
 
 ### Compressing Images

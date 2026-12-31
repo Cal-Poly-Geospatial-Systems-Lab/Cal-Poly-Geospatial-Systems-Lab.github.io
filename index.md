@@ -56,19 +56,15 @@ Ground control targets are deployed before flight and appear in the imagery, and
   </figure>
 </div>
 
-<div class="image-pair">
-  <figure>
-    <img src="{{ '/assets/images/projects/picoCreek/picoCreek26_dtmHS_small_16x.webp' | relative_url }}"
-         alt="Hillshade of the Pico Creek digital terrain model">
-    <figcaption>Hillshade of Pico Creek digital terrain model (DTM)</figcaption>
-  </figure>
-
-  <figure>
-    <img src="{{ '/assets/images/projects/picoCreek/picoCreek26_dsmHS_small_16x.webp' | relative_url }}"
-         alt="Hillshade of the Pico Creek digital surface model">
-    <figcaption>Hillshade of Pico Creek digital surface model (DSM)</figcaption>
-  </figure>
-</div>
+{% include imageComparison.html
+  left_image="/assets/images/projects/picoCreek/picoCreek26_dtmHS_small_16x.webp"
+  left_alt="Hillshade of Pico Creek digital terrain model"
+  left_label="DTM"
+  right_image="/assets/images/projects/picoCreek/picoCreek26_dsmHS_small_16x.webp"
+  right_alt="Hillshade of Pico Creek digital surface model"
+  right_label="DSM"
+  caption="Hillshades of Pico Creek digital terrain model (left) and digital surface model (right)."
+%}
 
 ## Lettuce Fusarium Wilt Disease Analysis - Guadalupe, CA
 <div class="image-single">

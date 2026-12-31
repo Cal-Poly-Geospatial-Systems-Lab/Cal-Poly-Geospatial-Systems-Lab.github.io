@@ -1,0 +1,145 @@
+.imageComparison {
+  margin: 1rem;
+}
+
+// Fallback: show both images side by side when JavaScript is unavailable.
+.imageComparison__images {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+
+  @media screen and (max-width: $medium-breakpoint) {
+    grid-template-columns: 1fr;
+  }
+}
+
+// Show the left image first in the fallback layout.
+.imageComparison__overlay {
+  order: -1;
+}
+
+.imageComparison__images img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.imageComparison__label,
+.imageComparison__divider,
+.imageComparison__slider {
+  display: none;
+}
+
+.imageComparison__caption {
+  margin: 0;
+  text-align: center;
+}
+
+// The comparison layout is enabled by JavaScript.
+.imageComparison.is-ready {
+  .imageComparison__images {
+    --comparison-position: 50%;
+    display: block;
+    position: relative;
+  }
+
+  .imageComparison__overlay {
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 calc(100% - var(--comparison-position)) 0 0);
+    pointer-events: none;
+  }
+
+  .imageComparison__overlay img {
+    width: 100%;
+    height: 100%;
+  }
+
+  .imageComparison__label {
+    display: block;
+    position: absolute;
+    top: 0.75rem;
+    z-index: 1;
+    padding: 0.25rem 0.5rem;
+    color: #fff;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 0.2rem;
+    pointer-events: none;
+  }
+
+  .imageComparison__label--left {
+    left: 0.75rem;
+  }
+
+  .imageComparison__label--right {
+    right: 0.75rem;
+  }
+
+  .imageComparison__divider {
+    display: block;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--comparison-position);
+    width: 3px;
+    background: #fff;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+    transform: translateX(-50%);
+    pointer-events: none;
+  }
+  
+  .imageComparison__handle {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    width: 3rem;
+    height: 3rem;
+    box-sizing: border-box;
+    border: 2px solid #fff;
+    border-radius: 50%;
+    background: #222;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.8);
+    transform: translate(-50%, -50%);
+  }
+  
+  .imageComparison__arrow {
+    width: 0.45rem;
+    height: 0.45rem;
+    border-top: 2px solid #fff;
+    border-right: 2px solid #fff;
+  }
+  
+  .imageComparison__arrow--left {
+    transform: rotate(-135deg);
+  }
+  
+  .imageComparison__arrow--right {
+    transform: rotate(45deg);
+  }
+  
+  .imageComparison__bar {
+    width: 2px;
+    height: 1.1rem;
+    background: #fff;
+  }
+
+  .imageComparison__slider {
+    display: block;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    opacity: 0;
+    cursor: ew-resize;
+  }
+
+  .imageComparison__images:focus-within {
+    outline: 3px solid #155799;
+    outline-offset: 3px;
+  }
+}
