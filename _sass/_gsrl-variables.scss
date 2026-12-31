@@ -1,0 +1,7 @@
+$header-bg-color-middle: mix($header-bg-color, $header-bg-color-secondary, 50%);
+$header-color-accent: #9c0852;
+$header-color-accent-secondary: #bd660f;
+
+$navbar-bg-color: rgba(255, 255, 255, 0.2); // translucent; frosted glass effect
+$navbar-text-color: $header-heading-color;
+$navbar-text-color-hovered: $header-heading-color;

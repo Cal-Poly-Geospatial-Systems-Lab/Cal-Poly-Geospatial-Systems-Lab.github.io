@@ -1,0 +1,54 @@
+// to be applied to div elements containing a figure, which contains an img and figcaption
+.image-single {
+  display: flex;
+  justify-content: center;
+  margin: var(--imageSingle-margin, 1rem);
+
+  figure {
+    width: var(--imageSingle-imageWidth, 100%);
+    margin: 0;
+    text-align: center;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: var(--imageSingle-imageHeight, auto);
+    max-height: var(--imageSingle-maxHeight, none);
+    object-fit: contain;
+  }
+
+  @media screen and (max-width: $medium-breakpoint) {
+    // if imageSingle-imageWidth is overriden, use the full width on narrow screens.
+    figure {
+      width: 100%;
+    }
+  }
+}
+
+// to be applied to div elements containing figures, which contain imgs and figcaptions
+.image-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  column-gap: var(--imagePair-colGap, 1rem);
+  row-gap: var(--imagePair-rowGap, 1rem);
+  margin: var(--imagePair-margin, 1rem);
+
+  figure {
+    margin: 0;
+    text-align: center;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: var(--imagePair-imageHeight, auto);
+    max-height: var(--imagePair-maxHeight, none);
+    object-fit: contain;
+  }
+
+  @media screen and (max-width: $medium-breakpoint) {
+    grid-template-columns: 1fr;
+  }
+}
